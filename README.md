@@ -4,4 +4,4 @@ I have used manual uploading before but this is first time using terminal code t
 
 - 1st version was about how to push into github using terminal command.
 - 3rd version is about Html css
-- This is 4th version will be my first javascript code.
+- This is 4th version will be my javascript code.
